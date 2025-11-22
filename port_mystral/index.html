@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Les Courants Secrets de Port-Mystral : Un roman d'enquête scientifique et écologique pour les 9-14 ans.">
+    <meta name="theme-color" content="#FDFBF7">
+    <title>Les Courants Secrets de Port-Mystral</title>
+    <link rel="manifest" href="manifest.json">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Patrick+Hand&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Navigation Mobile -->
+    <nav class="navbar">
+        <button id="themeToggle" class="theme-toggle" aria-label="Changer de thème">
+            <span class="icon">🌙</span>
+        </button>
+        <div class="logo">Port-Mystral</div>
+        <button class="menu-toggle" id="menuToggle" aria-label="Ouvrir le menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#histoire">L'Histoire</a></li>
+            <li><a href="#personnages">Personnages</a></li>
+            <li><a href="#extraits">Extraits</a></li>
+            <li><a href="#quiz">Quiz</a></li>
+            <li><a href="#parents">Parents</a></li>
+            <li><a href="#club" class="btn-nav">Rejoindre le Club</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-content">
+            <span class="tagline">Quand la mer change de règles, deux enfants suivent les indices de la science.</span>
+            <h1>Les Courants Secrets de Port-Mystral</h1>
+            <p class="hero-subtitle">Une eau mystérieusement "épaisse", des rumeurs de malédiction... À Port-Mystral,
+                Luna et Théo mènent l'enquête pour découvrir la vérité cachée sous les vagues.</p>
+            <div class="hero-buttons">
+                <a href="#histoire" class="btn btn-primary">Découvrir l'histoire</a>
+                <a href="#extraits" class="btn btn-secondary">Lire un extrait</a>
+            </div>
+        </div>
+        <div class="hero-image-container">
+            <img src="assets/images/hero.png" alt="Illustration de Port-Mystral, eau étrange et deux enfants enquêteurs"
+                class="hero-image">
+        </div>
+    </header>
+
+    <main>
+        <!-- Section Le Mystère -->
+        <section id="histoire" class="section-mystery">
+            <div class="container">
+                <h2 class="section-title">Le Mystère de Port-Mystral</h2>
+                <div class="mystery-grid">
+                    <div class="mystery-text">
+                        <p>Tout commence par une sensation étrange : l'eau du port semble plus "lourde", les algues sont
+                            veloutées, et les bouées flottent de travers. Les anciens parlent d'une malédiction, mais
+                            Luna et Théo ne croient pas aux fantômes.</p>
+                        <p>Armés de tubes à essai, de balances et de leurs carnets, ils découvrent que la densité de
+                            l'eau change de manière inexplicable. Une source hydrothermale, réveillée par un
+                            micro-séisme, bouleverse l'écosystème.</p>
+                        <p>Entre science rigoureuse et accusations hâtives contre l'usine locale, ils devront faire
+                            preuve de courage pour rétablir la vérité.</p>
+                        <div class="tags">
+                            <span class="tag">Pour les 9-14 ans</span>
+                            <span class="tag">Enquête</span>
+                            <span class="tag">Science</span>
+                            <span class="tag">Écologie</span>
+                            <span class="tag">Courage</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Personnages -->
+        <section id="personnages" class="section-characters">
+            <div class="container">
+                <h2 class="section-title">Les Protagonistes</h2>
+                <div class="characters-scroll">
+                    <!-- Luna -->
+                    <div class="char-card">
+                        <div class="char-icon">L</div>
+                        <h3>Luna Mercier</h3>
+                        <p class="char-age">12 ans</p>
+                        <ul class="char-traits">
+                            <li><strong>Qualité :</strong> Lucide, curieuse</li>
+                            <li><strong>Défaut :</strong> Impulsive</li>
+                            <li><strong>Mission :</strong> Transformer son intuition en méthode scientifique.</li>
+                        </ul>
+                    </div>
+                    <!-- Théo -->
+                    <div class="char-card">
+                        <div class="char-icon">T</div>
+                        <h3>Théo Dubois</h3>
+                        <p class="char-age">12 ans</p>
+                        <ul class="char-traits">
+                            <li><strong>Qualité :</strong> Logique, ingénieux</li>
+                            <li><strong>Défaut :</strong> Réservé</li>
+                            <li><strong>Mission :</strong> Trouver sa voix pour défendre la vérité.</li>
+                        </ul>
+                    </div>
+                    <!-- Dr Archimède -->
+                    <div class="char-card">
+                        <div class="char-icon">A</div>
+                        <h3>Dr Archimède</h3>
+                        <p class="char-age">Mentor</p>
+                        <ul class="char-traits">
+                            <li><strong>Rôle :</strong> Ancien chercheur excentrique</li>
+                            <li><strong>Passion :</strong> La transmission du savoir</li>
+                            <li><strong>Mission :</strong> Guider les enfants sans faire le travail à leur place.</li>
+                        </ul>
+                    </div>
+                    <!-- Dr Élise Tamar -->
+                    <div class="char-card">
+                        <div class="char-icon">E</div>
+                        <h3>Dr Élise Tamar</h3>
+                        <p class="char-age">Océanographe</p>
+                        <ul class="char-traits">
+                            <li><strong>Rôle :</strong> Scientifique médiatique</li>
+                            <li><strong>Secret :</strong> Un conflit d'intérêts</li>
+                            <li><strong>Leçon :</strong> La science doit être transparente.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Extrait Interactif -->
+        <section id="extraits" class="section-excerpt">
+            <div class="container">
+                <h2 class="section-title">Plonge dans l'aventure</h2>
+                <div class="excerpt-controls">
+                    <button class="btn-switch active" data-target="excerpt-quai">Sur le Quai</button>
+                    <button class="btn-switch" data-target="excerpt-atelier">Dans l'Atelier</button>
+                </div>
+
+                <div class="excerpt-content active" id="excerpt-quai">
+                    <p>Luna retira ses chaussures et descendit l'échelle de fer rouillé. L'eau de Port-Mystral était
+                        habituellement glaciale en octobre, mais aujourd'hui, elle semblait... différente.</p>
+                    <p>Dès que ses orteils touchèrent la surface, elle frissonna. Ce n'était pas le froid. C'était la
+                        texture. L'eau paraissait <span class="highlight">épaisse</span>, presque huileuse, bien qu'elle
+                        fût parfaitement claire. Autour de l'échelle, les algues ne dansaient pas avec le courant
+                        habituel ; elles semblaient figées, comme prises dans de la gelée.</p>
+                    <p>— Théo ! cria-t-elle en levant la tête. Regarde la bouée jaune !</p>
+                    <p>Théo s'approcha du bord. La bouée, qui d'ordinaire flottait joyeusement, était penchée sur le
+                        côté, comme si une main invisible la tirait vers le fond. </p>
+                    <p>— C'est impossible, murmura Théo. La <span class="highlight">poussée d'Archimède</span> devrait
+                        la maintenir droite. Sauf si... sauf si l'eau a changé.</p>
+                </div>
+
+                <div class="excerpt-content" id="excerpt-atelier">
+                    <p>Le Dr Archimède posa un bécher rempli d'eau de mer sur sa table encombrée. Il sortit un œuf frais
+                        de sa poche et le plongea délicatement dans le récipient. L'œuf coula à pic.</p>
+                    <p>— Observez bien, dit-il en ajustant ses lunettes de travers. Ici, nous avons de l'eau normale.
+                        <span class="highlight">Densité</span> classique.
+                    </p>
+                    <p>Il prit un second bécher, rempli de l'eau rapportée par Luna. Il y plongea un autre œuf. Cette
+                        fois, l'œuf resta en suspension au milieu du liquide.</p>
+                    <p>— Incroyable ! s'exclama Théo. La <span class="highlight">masse volumique</span> de cette eau est
+                        plus élevée !</p>
+                    <p>— Exactement, mon garçon. <span class="highlight">ρ = m/V</span>. Cette eau est plus lourde. Ce
+                        qui signifie qu'elle vient d'ailleurs... peut-être des profondeurs de la terre.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Expérience -->
+        <section class="section-experience">
+            <div class="container">
+                <h2 class="section-title">Ce que tu vas vivre</h2>
+                <ul class="experience-list">
+                    <li>
+                        <span class="icon">🔍</span>
+                        <p>Résoudre un mystère marin sans magie, juste avec des indices et des mesures.</p>
+                    </li>
+                    <li>
+                        <span class="icon">💡</span>
+                        <p>Comprendre la densité et la pression sans formule compliquée.</p>
+                    </li>
+                    <li>
+                        <span class="icon">🛡️</span>
+                        <p>Voir comment déjouer les rumeurs et les fausses informations.</p>
+                    </li>
+                    <li>
+                        <span class="icon">📓</span>
+                        <p>Découvrir le pouvoir d'un carnet, d'un drone bricolé et d'un bon mentor.</p>
+                    </li>
+                    <li>
+                        <span class="icon">🍂</span>
+                        <p>Sentir la mer, le vent et la lumière d'automne sur Port-Mystral.</p>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Section Interactions -->
+        <section id="quiz" class="section-interactions">
+            <div class="container">
+                <h2 class="section-title">Interactions</h2>
+
+                <div class="interaction-wrapper">
+                    <!-- Quiz -->
+                    <div class="quiz-container">
+                        <h3>Quiz : Quel détective scientifique es-tu ?</h3>
+                        <div id="quiz-question-container">
+                            <p id="quiz-question">Question...</p>
+                            <div class="quiz-options" id="quiz-options">
+                                <!-- Options générées par JS -->
+                            </div>
+                        </div>
+                        <div id="quiz-result" class="hidden">
+                            <h4>Ton profil : <span id="profile-name"></span></h4>
+                            <p id="profile-desc"></p>
+                            <button class="btn btn-secondary" id="restart-quiz">Recommencer</button>
+                        </div>
+                    </div>
+
+                    <!-- Sondage -->
+                    <div class="poll-container">
+                        <h3>Sondage</h3>
+                        <p>Qu'est-ce qui t'attire le plus dans ce roman ?</p>
+                        <div class="poll-options">
+                            <button class="poll-btn" data-option="mystere">Le mystère de l'eau</button>
+                            <button class="poll-btn" data-option="science">Les expériences scientifiques</button>
+                            <button class="poll-btn" data-option="village">Le village côtier</button>
+                            <button class="poll-btn" data-option="equipe">L'équipe Luna & Théo</button>
+                        </div>
+                        <div id="poll-results" class="hidden">
+                            <!-- Résultats générés par JS -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Parents -->
+        <section id="parents" class="section-parents">
+            <div class="container">
+                <div class="parents-content">
+                    <h2>Pour les parents et les enseignants</h2>
+                    <p class="lead">"Une histoire captivante qui fait aimer la démarche scientifique et l'esprit
+                        critique sans alourdir la lecture."</p>
+                    <p><strong>Les Courants Secrets de Port-Mystral</strong> est une aventure réaliste ancrée dans les
+                        enjeux écologiques contemporains. Conçu pour les lecteurs de 9 à 14 ans (niveau CM2 - 3ème), le
+                        roman aborde des notions clés du programme de sciences (masse volumique, poussée d'Archimède,
+                        pression) de manière ludique et intégrée à l'intrigue.</p>
+                    <p>Au-delà de la science, c'est un récit sur la transmission, le courage de penser par soi-même face
+                        aux rumeurs, et l'importance de protéger notre environnement.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Auteur -->
+        <section class="section-author">
+            <div class="container">
+                <div class="author-card">
+                    <div class="author-photo-placeholder"></div>
+                    <div class="author-bio">
+                        <h3>À propos de l'auteur</h3>
+                        <p>Passionné par la mer et la vulgarisation scientifique, l'auteur cherche à donner aux jeunes
+                            lecteurs des outils pour questionner le monde qui les entoure. Persuadé que la curiosité est
+                            le plus beau des défauts, il mêle suspense et savoir dans des récits où l'intelligence est
+                            la véritable héroïne.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section CTA Final -->
+        <section id="club" class="section-cta-final">
+            <div class="container">
+                <h2>Rejoindre les Détectives Scientifiques</h2>
+                <p>Reçois des fiches d'expériences simples à faire à la maison et les nouvelles de Port-Mystral.</p>
+                <form class="newsletter-form"
+                    onsubmit="event.preventDefault(); alert('Merci pour votre inscription ! (Simulation)');">
+                    <input type="email" placeholder="Ton email (ou celui de tes parents)" required>
+                    <button type="submit" class="btn btn-primary">S'inscrire</button>
+                </form>
+                <div class="final-links">
+                    <a href="#" class="btn btn-outline">Acheter le roman</a>
+                    <a href="#" class="btn btn-text">Télécharger un extrait PDF</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Les Courants Secrets de Port-Mystral. Tous droits réservés.</p>
+            <div class="footer-links">
+                <a href="#">Mentions légales</a>
+                <a href="#">Contact</a>
+                <a href="#">Instagram</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
